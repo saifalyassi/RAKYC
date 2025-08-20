@@ -1,0 +1,8 @@
+{
+  "name": "rakyc",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && rsync -av --exclude='.git' --exclude='node_modules' --exclude='.github' --exclude='push-to-github.sh' --exclude='.vscode' --exclude='README.md' --exclude='package.json' ./ dist/",
+    "start": "python3 -m http.server 8000"
+  }
+}
